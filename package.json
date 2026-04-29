@@ -1,0 +1,26 @@
+{
+  "name": "animation-generator",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "@vitejs/plugin-react": "^6.0.1",
+    "gifenc": "^1.0.3",
+    "lucide-react": "^1.14.0",
+    "mediabunny": "^1.42.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "vite": "^8.0.10"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.3"
+  }
+}
